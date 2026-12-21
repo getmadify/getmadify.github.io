@@ -114,3 +114,5 @@ td:first-child{white-space:nowrap}
   .guide aside{position:static;flex-flow:row wrap;gap:2px 18px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fuse span,.fuse i{animation:none}.fuse i{width:60%}}
+
+.policy{max-width:760px;padding-block:48px 80px}
