@@ -55,6 +55,13 @@
   <li><t-en>Choose your language and shortcuts, then <b>Install now</b>. No administrator rights are needed.</t-en><t-id>Pilih bahasa dan pintasan, lalu <b>Pasang sekarang</b>. Tidak perlu hak administrator.</t-id></li>
 </ol>
 <img src="images/installer.png" alt="Madify installer" loading="lazy">
+<h3><t-en>Install from PowerShell</t-en><t-id>Pasang lewat PowerShell</t-id></h3>
+<p><t-en>Version 1.0.1 and later can install without a window. The same commands also update Madify; close it first.</t-en><t-id>Versi 1.0.1 ke atas bisa dipasang tanpa jendela. Perintah yang sama juga memperbarui Madify; tutup dulu Madify-nya.</t-id></p>
+<pre>$f = "$env:TEMP\Madify-Setup.exe"
+Invoke-WebRequest https://github.com/madriztra/Madify/releases/latest/download/Madify-Setup.exe -OutFile $f
+Get-FileHash $f
+Start-Process $f --silent -Wait</pre>
+<p><t-en><code>Get-FileHash</code> prints the SHA-256, so you can compare it with the release page.</t-en><t-id><code>Get-FileHash</code> menampilkan SHA-256, supaya bisa kamu cocokkan dengan halaman rilis.</t-id></p>
 
 <h2 id="first"><t-en>First start</t-en><t-id>Pertama dibuka</t-id></h2>
 <p><t-en>A short welcome tour lets you choose the theme, wallpaper, and a few preferences. Choose Skip to go straight to browsing. You can replay it in <b>Settings → About</b>.</t-en><t-id>Tur singkat membantumu memilih tema, wallpaper, dan beberapa preferensi. Pilih Lewati untuk langsung menjelajah. Bisa diputar ulang di <b>Pengaturan → Tentang</b>.</t-id></p>
