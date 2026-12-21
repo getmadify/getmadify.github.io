@@ -94,7 +94,8 @@ footer{padding:26px 0 40px;color:var(--dim);border-top:1px solid var(--line)}
 .doc h2{font-size:1.6rem;margin:52px 0 12px}
 .guide img{margin-top:18px}
 .guide li{margin:8px 0}
-pre{font:.88em/1.7 Consolas,monospace;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;overflow-x:auto}
+pre{color-scheme:dark;scrollbar-width:thin;scrollbar-color:var(--line) transparent;font:.88em/1.7 Consolas,monospace;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;overflow-x:auto}
+img+h3{margin-top:36px}
 kbd,code{font:.88em Consolas,monospace;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 7px;overflow-wrap:anywhere}
 table{width:100%;border-collapse:collapse}
 td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line)}
