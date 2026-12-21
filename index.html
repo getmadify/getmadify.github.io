@@ -25,22 +25,32 @@
 
 <main id="top">
 <section class="hero">
-  <canvas id="embers" aria-hidden="true"></canvas>
+  <canvas id="crater" aria-hidden="true"></canvas>
   <div class="wrap">
     <h1><t-en>The browser that keeps its own fire.</t-en><t-id>Browser yang menjaga apinya sendiri.</t-id></h1>
     <p class="lead"><t-en>Madify is a light web browser for Windows, written in Rust. The app is under 1 MB, and the volcano on your home page glows with the memory you use.</t-en><t-id>Madify adalah browser ringan untuk Windows yang ditulis dengan Rust. Aplikasinya di bawah 1 MB, dan gunung api di beranda menyala sesuai memori yang kamu pakai.</t-id></p>
     <p class="cta"><a class="btn" href="https://github.com/madriztra/Madify/releases/latest/download/Madify-Setup.exe"><t-en>Download for Windows</t-en><t-id>Unduh untuk Windows</t-id></a>
     <span class="note">1.4 MB, Windows 10 / 11 (64-bit)</span></p>
+    <div class="heat"><label for="heat"><t-en>Drag to raise memory use</t-en><t-id>Geser untuk menaikkan memori</t-id></label><input id="heat" type="range" min="0" max="100" value="38"></div>
   </div>
-  <figure class="shot"><img src="images/home.png" alt="Madify home page with a glowing volcano"></figure>
 </section>
+<figure class="shot"><img src="images/home.png" alt="Madify home page with a glowing volcano"></figure>
 
 <section id="features" class="wrap">
   <h2><t-en>Born in Madify</t-en><t-id>Lahir di Madify</t-id></h2>
   <div class="rows">
-    <article><h3><t-en>Living Crater</t-en><t-id>Kawah Hidup</t-id></h3><p><t-en>Lava grows as memory rises. The sky turns from dawn to night with your clock.</t-en><t-id>Lava membesar saat memori naik. Langitnya berubah dari fajar ke malam mengikuti jam.</t-id></p></article>
-    <article><h3><t-en>Ember tab</t-en><t-id>Tab Bara</t-id></h3><p><t-en>A private tab on a fuse. After 5 to 60 minutes it closes, and its history and cookies burn with it.</t-en><t-id>Tab privat bersumbu. Setelah 5 sampai 60 menit ia menutup, riwayat dan cookie-nya ikut hangus.</t-id></p></article>
-    <article><h3><t-en>Fire meter</t-en><t-id>Meter Api</t-id></h3><p><t-en>Memory use, live in the toolbar. One click puts every other tab to sleep without closing it.</t-en><t-id>Pemakaian memori langsung di toolbar. Satu klik menidurkan semua tab lain tanpa menutupnya.</t-id></p></article>
+    <article>
+      <div><h3><t-en>Living Crater</t-en><t-id>Kawah Hidup</t-id></h3><p><t-en>The volcano above lives on your home page. Its lava grows as memory rises, and its sky turns from dawn to night with your clock.</t-en><t-id>Gunung api di atas hidup di berandamu. Lavanya membesar saat memori naik, dan langitnya berubah dari fajar ke malam mengikuti jam.</t-id></p></div>
+      <img class="demo" src="images/crater.jpg" alt="" loading="lazy">
+    </article>
+    <article>
+      <div><h3><t-en>Ember tab</t-en><t-id>Tab Bara</t-id></h3><p><t-en>A private tab on a fuse. After 5 to 60 minutes it closes, and its own history and cookies burn with it. Your normal tabs stay signed in.</t-en><t-id>Tab privat bersumbu. Setelah 5 sampai 60 menit ia menutup, riwayat dan cookie tab itu ikut hangus. Login di tab biasa tetap aman.</t-id></p></div>
+      <div class="demo fuse" aria-hidden="true"><span><img src="images/logo.png" alt=""><t-en>Ember tab</t-en><t-id>Tab Bara</t-id><i></i></span></div>
+    </article>
+    <article>
+      <div><h3><t-en>Fire meter</t-en><t-id>Meter Api</t-id></h3><p><t-en>Memory use, live in the toolbar. One click puts every other tab to sleep without closing it. Try it.</t-en><t-id>Pemakaian memori langsung di toolbar. Satu klik menidurkan semua tab lain tanpa menutupnya. Coba saja.</t-id></p></div>
+      <div class="demo meter"><div class="tabs" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div><div class="gauge" aria-hidden="true"><i></i></div><button type="button" aria-pressed="false"><t-en>Douse other tabs</t-en><t-id>Padamkan tab lain</t-id></button></div>
+    </article>
   </div>
 </section>
 
@@ -52,7 +62,7 @@
 
 <section id="themes" class="wrap">
   <h2><t-en>Twelve themes. The whole window follows.</t-en><t-id>Dua belas tema. Seluruh jendela ikut berubah.</t-id></h2>
-  <p class="small"><t-en>Pick one to see it here.</t-en><t-id>Pilih satu untuk melihatnya di sini.</t-id></p>
+  <p class="small"><t-en>Pick one. This page follows too.</t-en><t-id>Pilih satu. Halaman ini juga ikut berubah.</t-id></p>
   <div class="swatches" role="group" aria-label="Themes"></div>
   <div class="mini" aria-hidden="true"><div class="mbar"><i></i><i class="addr"></i></div><div class="mhero"></div><div class="mcards"><i></i><i></i><i></i></div></div>
 </section>
