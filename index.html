@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Madify: a light, warm browser for Windows</title>
+<meta name="description" content="Madify is a light web browser for Windows, written in Rust. Under 1 MB, with 12 themes, real download speeds, encrypted DNS, and tabs that burn themselves.">
+<meta property="og:title" content="Madify">
+<meta property="og:description" content="A light, warm browser for Windows, written in Rust.">
+<meta property="og:image" content="https://getmadify.github.io/images/home.png">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#top"><img src="images/logo.png" alt="" width="30" height="30">Madify</a>
+  <nav>
+    <a href="#features"><t-en>Features</t-en><t-id>Fitur</t-id></a>
+    <a href="#themes"><t-en>Themes</t-en><t-id>Tema</t-id></a>
+    <a href="guide.html"><t-en>Guide</t-en><t-id>Panduan</t-id></a>
+    <a href="https://github.com/madriztra/Madify">GitHub</a>
+  </nav>
+  <button class="lang" type="button" aria-label="Change language / Ganti bahasa">ID</button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1><t-en>The browser that keeps its own fire.</t-en><t-id>Browser yang menjaga apinya sendiri.</t-id></h1>
+    <p class="lead"><t-en>Madify is a light web browser for Windows, written in Rust. The app is under 1 MB, and the volcano on your home page glows with the memory you use.</t-en><t-id>Madify adalah browser ringan untuk Windows yang ditulis dengan Rust. Aplikasinya di bawah 1 MB, dan gunung api di beranda menyala sesuai memori yang kamu pakai.</t-id></p>
+    <p class="cta"><a class="btn" href="https://github.com/madriztra/Madify/releases/latest/download/Madify-Setup.exe"><t-en>Download for Windows</t-en><t-id>Unduh untuk Windows</t-id></a>
+    <span class="note">1.4 MB, Windows 10 / 11 (64-bit)</span></p>
+  </div>
+  <figure class="shot"><img src="images/home.png" alt="Madify home page with a glowing volcano"></figure>
+</section>
+
+<section id="features" class="wrap">
+  <h2><t-en>Born in Madify</t-en><t-id>Lahir di Madify</t-id></h2>
+  <div class="rows">
+    <article><h3><t-en>Living Crater</t-en><t-id>Kawah Hidup</t-id></h3><p><t-en>Lava grows as memory rises. The sky turns from dawn to night with your clock.</t-en><t-id>Lava membesar saat memori naik. Langitnya berubah dari fajar ke malam mengikuti jam.</t-id></p></article>
+    <article><h3><t-en>Ember tab</t-en><t-id>Tab Bara</t-id></h3><p><t-en>A private tab on a fuse. After 5 to 60 minutes it closes, and its history and cookies burn with it.</t-en><t-id>Tab privat bersumbu. Setelah 5 sampai 60 menit ia menutup, riwayat dan cookie-nya ikut hangus.</t-id></p></article>
+    <article><h3><t-en>Fire meter</t-en><t-id>Meter Api</t-id></h3><p><t-en>Memory use, live in the toolbar. One click puts every other tab to sleep without closing it.</t-en><t-id>Pemakaian memori langsung di toolbar. Satu klik menidurkan semua tab lain tanpa menutupnya.</t-id></p></article>
+  </div>
+</section>
+
+<section class="wrap split">
+  <div><h2><t-en>Downloads that tell the truth</t-en><t-id>Unduhan yang jujur</t-id></h2>
+  <p><t-en>Speed is counted from the bytes that actually arrive, four times a second. You see the percentage, the time left, and the average when it ends. Pause and resume when you need to.</t-en><t-id>Kecepatan dihitung dari byte yang benar-benar datang, empat kali per detik. Kamu melihat persentase, sisa waktu, dan rata-ratanya saat selesai. Bisa dijeda dan dilanjutkan.</t-id></p></div>
+  <img src="images/downloads.png" alt="Downloads page with speed and time left" loading="lazy">
+</section>
+
+<section id="themes" class="wrap">
+  <h2><t-en>Twelve themes. The whole window follows.</t-en><t-id>Dua belas tema. Seluruh jendela ikut berubah.</t-id></h2>
+  <p class="small"><t-en>Pick one to see it here.</t-en><t-id>Pilih satu untuk melihatnya di sini.</t-id></p>
+  <div class="swatches" role="group" aria-label="Themes"></div>
+  <div class="mini" aria-hidden="true"><div class="mbar"><i></i><i class="addr"></i></div><div class="mhero"></div><div class="mcards"><i></i><i></i><i></i></div></div>
+</section>
+
+<section class="wrap split flip">
+  <div><h2><t-en>Choose who answers your DNS</t-en><t-id>Pilih sendiri DNS-mu</t-id></h2>
+  <p><t-en>Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, or your own server. Lookups are encrypted, and your Windows settings stay as they are.</t-en><t-id>Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, atau server sendiri. Permintaannya terenkripsi, dan pengaturan Windows kamu tidak berubah.</t-id></p></div>
+  <img src="images/dns.png" alt="DNS settings in the Neon theme" loading="lazy">
+</section>
+
+<section class="wrap facts">
+  <h2><t-en>Good to know</t-en><t-id>Perlu diketahui</t-id></h2>
+  <dl>
+    <dt><t-en>What renders the pages?</t-en><t-id>Apa yang menampilkan halaman web?</t-id></dt>
+    <dd><t-en>Microsoft's WebView2 (Chromium), which Windows 11 already includes. Everything around the page is Madify's own Rust code.</t-en><t-id>WebView2 (Chromium) dari Microsoft, yang sudah ada di Windows 11. Semua di sekeliling halaman adalah kode Rust milik Madify.</t-id></dd>
+    <dt><t-en>Why does Windows show a warning?</t-en><t-id>Kenapa Windows memunculkan peringatan?</t-id></dt>
+    <dd><t-en>The installer is not code-signed yet. Compare its SHA-256 with the release page before choosing More info and Run anyway.</t-en><t-id>Installernya belum punya tanda tangan digital. Cocokkan SHA-256-nya dengan halaman rilis sebelum memilih More info dan Run anyway.</t-id></dd>
+    <dt><t-en>What is missing?</t-en><t-id>Apa yang belum ada?</t-id></dt>
+    <dd><t-en>Chrome extensions and sync between computers.</t-en><t-id>Ekstensi Chrome dan sinkronisasi antarkomputer.</t-id></dd>
+  </dl>
+</section>
+
+<section class="end">
+  <img src="images/icon.png" alt="" width="96" height="96">
+  <h2><t-en>Light it up.</t-en><t-id>Nyalakan apinya.</t-id></h2>
+  <p class="cta"><a class="btn" href="https://github.com/madriztra/Madify/releases/latest/download/Madify-Setup.exe"><t-en>Download for Windows</t-en><t-id>Unduh untuk Windows</t-id></a>
+  <a class="plain" href="guide.html"><t-en>Read the guide</t-en><t-id>Baca panduannya</t-id></a></p>
+</section>
+</main>
+<footer class="wrap">© 2026 madriztra</footer>
+<script src="site.js"></script>
+</body>
+</html>
