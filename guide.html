@@ -7,7 +7,7 @@
 <meta name="description" content="How to install, set up, update, and remove Madify, the lightweight web browser for Windows, with keyboard shortcuts and DNS settings.">
 <link rel="canonical" href="https://getmadify.github.io/guide.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#120d1a">
+<meta name="theme-color" content="#1b1920">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Madify">
 <meta property="og:url" content="https://getmadify.github.io/guide.html">
@@ -23,7 +23,7 @@
 </head>
 <body class="doc">
 <header class="bar">
-  <a class="brand" href="index.html"><img src="images/logo.png" alt="" width="30" height="30">Madify</a>
+  <a class="brand" href="index.html"><img src="images/logo.png" alt="" width="34" height="34">Madify</a>
   <nav>
     <a href="index.html#features"><t-en>Features</t-en><t-id>Fitur</t-id></a>
     <a href="index.html#themes"><t-en>Themes</t-en><t-id>Tema</t-id></a>
@@ -32,7 +32,7 @@
   </nav>
   <button class="lang" type="button" aria-label="Change language / Ganti bahasa">ID</button>
 </header>
-<div class="wrap guide">
+<div class="band guide">
 <aside>
   <a href="#install"><t-en>Install</t-en><t-id>Pasang</t-id></a>
   <a href="#first"><t-en>First start</t-en><t-id>Pertama dibuka</t-id></a>
@@ -63,12 +63,15 @@ Get-FileHash $f
 Start-Process $f --silent -Wait</pre>
 <p><t-en><code>Get-FileHash</code> prints the SHA-256, so you can compare it with the release page.</t-en><t-id><code>Get-FileHash</code> menampilkan SHA-256, supaya bisa kamu cocokkan dengan halaman rilis.</t-id></p>
 
+<h3><t-en>Portable version</t-en><t-id>Versi portable</t-id></h3>
+<p><t-en>Download <b>Madify-Portable.zip</b> from the <a href="https://github.com/madriztra/Madify/releases/latest">latest release</a>, unzip it, and run <code>Madify.exe</code>. Your data stays in the <code>data</code> folder next to it.</t-en><t-id>Unduh <b>Madify-Portable.zip</b> dari <a href="https://github.com/madriztra/Madify/releases/latest">rilis terbaru</a>, ekstrak, lalu jalankan <code>Madify.exe</code>. Datamu tersimpan di folder <code>data</code> di sebelahnya.</t-id></p>
+
 <h2 id="first"><t-en>First start</t-en><t-id>Pertama dibuka</t-id></h2>
 <p><t-en>A short welcome tour lets you choose the theme, wallpaper, and a few preferences. Choose Skip to go straight to browsing. You can replay it in <b>Settings → About</b>.</t-en><t-id>Tur singkat membantumu memilih tema, wallpaper, dan beberapa preferensi. Pilih Lewati untuk langsung menjelajah. Bisa diputar ulang di <b>Pengaturan → Tentang</b>.</t-id></p>
 <img src="images/welcome.png" alt="Welcome screen" loading="lazy">
 
 <h2 id="theme"><t-en>Theme and wallpaper</t-en><t-id>Tema dan wallpaper</t-id></h2>
-<p><t-en>Open the three-dot menu and choose <b>Theme</b>. Twelve themes recolor the bars, cards, and buttons. Below them you can choose a wallpaper or your own image, and switch between dark, light, and automatic.</t-en><t-id>Buka menu titik tiga lalu pilih <b>Tema</b>. Dua belas tema mengubah warna bar, kartu, dan tombol. Di bawahnya kamu bisa memilih wallpaper atau gambar sendiri, serta mode gelap, terang, atau otomatis.</t-id></p>
+<p><t-en>Open the three-dot menu and choose <b>Theme</b>. Twelve themes recolor the bars, cards, and buttons. Below them you can choose a wallpaper or your own image, and switch between dark, light, AMOLED black, and automatic.</t-en><t-id>Buka menu titik tiga lalu pilih <b>Tema</b>. Dua belas tema mengubah warna bar, kartu, dan tombol. Di bawahnya kamu bisa memilih wallpaper atau gambar sendiri, serta mode gelap, terang, hitam AMOLED, atau otomatis.</t-id></p>
 <img src="images/themes.png" alt="Theme picker" loading="lazy">
 
 <h2 id="memory"><t-en>Save memory</t-en><t-id>Hemat memori</t-id></h2>
@@ -100,11 +103,13 @@ Start-Process $f --silent -Wait</pre>
 <tr><td><kbd>Ctrl</kbd> <kbd>D</kbd></td><td><t-en>Bookmark this page</t-en><t-id>Bookmark halaman</t-id></td></tr>
 <tr><td><kbd>Ctrl</kbd> <kbd>H</kbd></td><td><t-en>History</t-en><t-id>Riwayat</t-id></td></tr>
 <tr><td><kbd>Ctrl</kbd> <kbd>F</kbd></td><td><t-en>Find in page</t-en><t-id>Cari di halaman</t-id></td></tr>
+<tr><td><kbd>Alt</kbd> <kbd>T</kbd></td><td><t-en>Translate this page, or show the original</t-en><t-id>Terjemahkan halaman, atau tampilkan aslinya</t-id></td></tr>
+<tr><td><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>V</kbd></td><td><t-en>Paste and go, in the address bar</t-en><t-id>Tempel dan buka, di kotak alamat</t-id></td></tr>
 <tr><td><kbd>F11</kbd></td><td><t-en>Full screen; F11 or Esc to leave</t-en><t-id>Layar penuh; F11 atau Esc untuk keluar</t-id></td></tr>
 </table>
 </main>
 </div>
-<footer class="wrap">© 2026 madriztra · <a href="privacy.html"><t-en>Privacy</t-en><t-id>Privasi</t-id></a></footer>
+<footer><span>© 2026 madriztra</span><a href="privacy.html"><t-en>Privacy</t-en><t-id>Privasi</t-id></a><a href="https://github.com/madriztra/Madify-Source"><t-en>Source code</t-en><t-id>Kode sumber</t-id></a><a href="https://github.com/madriztra/Madify/issues"><t-en>Report a problem</t-en><t-id>Laporkan masalah</t-id></a></footer>
 <script src="site.js"></script>
 </body>
 </html>
