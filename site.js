@@ -11,7 +11,7 @@
 
   // The same twelve themes as the app. A choice recolors every page of the site.
   const themes = [
-    ['Fire', 'Api', '#e02a55', '#ffa63a', '#7a55b0'], ['Violet', 'Ungu', '#7b3cff', '#ff6ac8', '#7b3cff'], ['Ocean', 'Laut', '#2468ff', '#2ee6d0', '#2468d0'],
+    ['Fire', 'Api', '#e02a55', '#ffa63a', '#7a55b0'], ['Purple', 'Ungu', '#7b3cff', '#ff6ac8', '#7b3cff'], ['Ocean', 'Laut', '#2468ff', '#2ee6d0', '#2468d0'],
     ['Forest', 'Hutan', '#12996a', '#b6e34a', '#1a9a62'], ['Gold', 'Emas', '#b4631a', '#ffdc80', '#b88020'], ['Rose', 'Mawar', '#ff2f74', '#ffa9a0', '#e03a78'],
     ['Ice', 'Es', '#1c8fd6', '#9be8ff', '#4aa8d8'], ['Neon', 'Neon', '#ff2bd6', '#22e0ff', '#9a2be8'], ['Sunset', 'Senja', '#f0562a', '#9a4dff', '#c84a60'],
     ['Matcha', 'Matcha', '#5a8f3c', '#d9e8a0', '#7a9a4a'], ['Coffee', 'Kopi', '#7a4a2c', '#e0b083', '#9a5f38'], ['Graphite', 'Grafit', '#5a6472', '#b9c2cf', '#78828f']
