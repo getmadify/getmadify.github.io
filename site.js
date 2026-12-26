@@ -23,13 +23,12 @@
     root.style.setProperty('--tint', themes[n][4]);
     if (box) [...box.children].forEach((b, i) => b.setAttribute('aria-pressed', i === n));
   };
-  if (box) themes.forEach(([en, id, x, y, tint], n) => {
+  if (box) themes.forEach(([en, id, x, y], n) => {
     const b = document.createElement('button');
     b.type = 'button';
     b.style.setProperty('--x', x);
     b.style.setProperty('--y', y);
-    b.style.setProperty('--tint', tint);
-    b.innerHTML = `<span class="mini"><i></i><i></i><i></i><i></i></span><b><t-en>${en}</t-en><t-id>${id}</t-id></b>`;
+    b.innerHTML = `<span class="swatch"></span><b><t-en>${en}</t-en><t-id>${id}</t-id></b>`;
     b.addEventListener('click', () => { pick(n); save('theme', n); });
     box.append(b);
   });
